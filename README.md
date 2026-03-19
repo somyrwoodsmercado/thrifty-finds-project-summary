@@ -12,6 +12,7 @@ Designed by [Somyr Woods-Mercado](https://www.linkedin.com/in/somyrwoodsmercado)
 The platform addresses a real gap in the secondhand shopping experience: the inability to quickly assess item value, authenticity, and brand information — both in physical thrift stores and online. Thrifty Finds solves this through a core **Scan feature** that lets users evaluate items in real time, alongside a marketplace where users can browse, save, list, and sell their own pieces.
 
 🔗 [View the full case study](https://somyrwoodsmercado.squarespace.com/thrifty-finds)
+🎨 [View the Figma file](https://www.figma.com/design/7ohksG9BhcUYveRrm8uOnq/Somyr-Woods-Mercado--Thrifty-Finds-Project--Copy-?node-id=52-917)
 
 ---
 
@@ -137,7 +138,7 @@ Usability Testing (n=5, remote, moderated) → Iteration
 
 ## Tools Used
 
-- **Figma** — wireframing, high-fidelity design, component library, and interactive prototyping
+- **Figma** — wireframing, high-fidelity design, component library, and interactive prototyping · [Open file ↗](https://www.figma.com/design/7ohksG9BhcUYveRrm8uOnq/Somyr-Woods-Mercado--Thrifty-Finds-Project--Copy-?node-id=52-917)
 - **Zoom** — remote moderated usability testing sessions
 - **Albert Sans** — Google Fonts typeface used throughout the interface
 
